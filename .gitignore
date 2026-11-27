@@ -1,0 +1,21 @@
+# dados do desafio
+data/
+*.csv
+ 
+# Exceção: resumo gerado pela EDA (é pequeno e reproduzível)
+# !figures/resumo_eda.csv
+ 
+# ambiente python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+ 
+# credenciais do kaggle
+kaggle.json
+ 
+# editor
+.vscode/
+.DS_Store
+Thumbs.db
