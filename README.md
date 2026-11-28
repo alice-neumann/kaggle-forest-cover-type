@@ -8,9 +8,17 @@ Trabalho prático de Machine Learning: desafio Kaggle
 
 ```
 kaggle-forest-cover-type/
-├── 01_eda.ipynb                    # Etapa 1: análise exploratória
-├── figures/                        # figuras e resumo gerados pelos notebooks
-├── data/                           # dados do Kaggle (não versionado)
+├── 01_eda.ipynb            # etapa 1: análise exploratória
+├── 02_preparacao.ipynb     # etapa 2: preparação, protocolo de avaliação e baseline
+├── 03_tentativas.ipynb     # etapa 3: regressão logística, Random Forest e k-NN
+├── 04_comparacao.ipynb     # etapa 4: comparação das técnicas
+├── utils.py                # funções compartilhadas pelos notebooks
+├── figures/                # figuras geradas pelos notebooks
+├── resultados/             # tabelas de resultados (CSV)
+├── submissoes/             # arquivos de submissão do Kaggle (não versionado)
+├── data/                   # dados do Kaggle (não versionado)
+│   ├── train.csv
+│   └── test.csv
 ├── requirements.txt
 └── README.md
 ```
@@ -47,9 +55,16 @@ O notebook deve ser executado com a raiz do projeto como diretório de trabalho,
 
 ## Ordem de execução
 
-| # | Arquivo           | O que faz                                          | Saídas                                       |
-| - | ----------------- | -------------------------------------------------- | --------------------------------------------- |
-| 1 | `01_eda`        | Análise exploratória                             | `figures/*.png`, `figures/resumo_eda.csv` |
-| 2 | `02_preparacao` | Preparação, protocolo de avaliação e baseline | `resultados/resultados_csv.csv`             |
+| # | Arquivo | O que faz | Saídas |
+|---|---|---|---|
+| 1 | `01_eda.ipynb` | Análise exploratória | `figures/01` a `04`, `figures/resumo_eda.csv` |
+| 2 | `02_preparacao.ipynb` | Preparação dos dados, protocolo de avaliação e baseline | `resultados/resultados_cv.csv` |
+| 3 | `03_tentativas.ipynb` | Ajuste, avaliação e submissão das três técnicas | `figures/05` a `07`, `resultados/`, `submissoes/` |
+| 4 | `04_comparacao.ipynb` | Comparação entre treino, validação e Kaggle | `figures/08`, `resultados/comparacao.csv`, `resultados/acuracia_reponderada.csv` |
+
+O notebook 03 leva de 10 a 25 minutos, conforme o computador. A etapa mais lenta é a previsão do
+k-NN nas cerca de 566 mil linhas do teste.
+
+As pontuações do Kaggle usadas no notebook 04 foram copiadas da página de cada submissão.
 
 Semente fixa em todo o código: `SEED = 42`.
