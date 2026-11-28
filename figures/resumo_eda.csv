@@ -1,0 +1,16 @@
+,valor
+linhas_treino,15120
+linhas_teste,565892
+n_atributos,54
+ausentes_treino,0
+ausentes_teste,0
+classes,7
+exemplos_por_classe_min_max,"(2160, 2160)"
+acc_baseline_majoritaria,0.1429
+colunas_constantes_treino,"['Soil_Type7', 'Soil_Type15']"
+soil_raros_(<10_no_treino),"['Soil_Type7', 'Soil_Type8', 'Soil_Type15', 'Soil_Type25', 'Soil_Type28']"
+hillshade3pm_zeros_treino,88
+vert_dist_hidro_negativos_treino,1139
+razao_amplitudes_numericos,134.5
+top3_info_mutua,"{'Elevation': 1.012, 'Wilderness_Area4': 0.417, 'Horizontal_Distance_To_Roadways': 0.317}"
+maior_|d|_treino_vs_teste,"('Elevation', 0.611)"
