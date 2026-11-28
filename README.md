@@ -1,4 +1,3 @@
-
 # Forest Cover Type Prediction
 
 Trabalho prático de Machine Learning: desafio Kaggle
@@ -47,10 +46,10 @@ Abra os notebooks em qualquer ambiente compatível com Jupyter e execute todas a
 O notebook deve ser executado com a raiz do projeto como diretório de trabalho, para que data/ e figures/ sejam encontrados.
 
 ## Ordem de execução
- 
-| # | Arquivo | O que faz | Saídas |
-|---|---|---|---|
-| 1 | `01_eda.ipynb` | Análise exploratória | `figures/*.png`, `figures/resumo_eda.csv` |
-| 2 | *(próximas etapas)* | Preparação, baseline, tentativas, comparação | arquivos de submissão |
- 
+
+| # | Arquivo           | O que faz                                          | Saídas                                       |
+| - | ----------------- | -------------------------------------------------- | --------------------------------------------- |
+| 1 | `01_eda`        | Análise exploratória                             | `figures/*.png`, `figures/resumo_eda.csv` |
+| 2 | `02_preparacao` | Preparação, protocolo de avaliação e baseline | `resultados/resultados_csv.csv`             |
+
 Semente fixa em todo o código: `SEED = 42`.

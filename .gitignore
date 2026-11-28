@@ -1,6 +1,7 @@
 # dados do desafio
 data/
 *.csv
+submissoes/
  
 # Exceção: resumo gerado pela EDA (é pequeno e reproduzível)
 # !figures/resumo_eda.csv
