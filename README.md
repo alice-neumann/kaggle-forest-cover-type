@@ -28,7 +28,7 @@ kaggle-forest-cover-type/
 Os dados **não** estão no repositório. Para obtê-los:
 
 1. Entrar no Kaggle, abrir a página do desafio e aceitar as regras.
-2. Acessar a página do desafio: [Forest Cover Type Prediction](https://www.kaggle.com/competitions/forest-cover-type-prediction)dos).
+2. Acessar a página do desafio: [Forest Cover Type Prediction](https://www.kaggle.com/competitions/forest-cover-type-prediction).
 3. Colocar os arquivos na pasta `data/`, na raiz  e descompactá-los
    Cara usaos arquivos a, defina a variável de ambiente `FOREST_DATA_DIR`.
 
@@ -55,12 +55,12 @@ O notebook deve ser executado com a raiz do projeto como diretório de trabalho,
 
 ## Ordem de execução
 
-| # | Arquivo | O que faz | Saídas |
-|---|---|---|---|
-| 1 | `01_eda.ipynb` | Análise exploratória | `figures/01` a `04`, `figures/resumo_eda.csv` |
-| 2 | `02_preparacao.ipynb` | Preparação dos dados, protocolo de avaliação e baseline | `resultados/resultados_cv.csv` |
-| 3 | `03_tentativas.ipynb` | Ajuste, avaliação e submissão das três técnicas | `figures/05` a `07`, `resultados/`, `submissoes/` |
-| 4 | `04_comparacao.ipynb` | Comparação entre treino, validação e Kaggle | `figures/08`, `resultados/comparacao.csv`, `resultados/acuracia_reponderada.csv` |
+| # | Arquivo                 | O que faz                                                   | Saídas                                                                                |
+| - | ----------------------- | ----------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 1 | `01_eda.ipynb`        | Análise exploratória                                      | `figures/01` a `04`, `figures/resumo_eda.csv`                                    |
+| 2 | `02_preparacao.ipynb` | Preparação dos dados, protocolo de avaliação e baseline | `resultados/resultados_cv.csv`                                                       |
+| 3 | `03_tentativas.ipynb` | Ajuste, avaliação e submissão das três técnicas        | `figures/05` a `07`, `resultados/`, `submissoes/`                              |
+| 4 | `04_comparacao.ipynb` | Comparação entre treino, validação e Kaggle             | `figures/08`, `resultados/comparacao.csv`, `resultados/acuracia_reponderada.csv` |
 
 O notebook 03 leva de 10 a 25 minutos, conforme o computador. A etapa mais lenta é a previsão do
 k-NN nas cerca de 566 mil linhas do teste.
